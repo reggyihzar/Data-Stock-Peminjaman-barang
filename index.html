@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Stok Barang</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Manajemen Stok Barang</h1>
+        
+        <h2>Tambah Barang Baru</h2>
+        <form id="addForm">
+            <input type="text" id="itemName" placeholder="Nama Barang" required>
+            <input type="number" id="itemStock" placeholder="Stok Awal" min="0" required>
+            <button type="submit">Tambah Barang</button>
+        </form>
+        
+        <h2>Ambil Barang</h2>
+        <form id="takeForm">
+            <select id="takeNameSelect">
+                <option value="">Pilih Barang</option>
+            </select>
+            <input type="text" id="takeName" placeholder="Atau ketik nama barang" required>
+            <input type="number" id="takeQuantity" placeholder="Jumlah" min="1" required>
+            <button type="submit">Ambil Barang</button>
+        </form>
+        <div id="message"></div>
+        
+        <h2>Pinjam Barang</h2>
+        <form id="borrowForm">
+            <select id="borrowNameSelect">
+                <option value="">Pilih Barang</option>
+            </select>
+            <input type="number" id="borrowQuantity" placeholder="Jumlah" min="1" required>
+            <input type="text" id="borrowerName" placeholder="Nama Peminjam" required>
+            <input type="date" id="borrowDate" required>
+            <button type="submit">Pinjam Barang</button>
+        </form>
+        
+        <h2>Daftar Barang dan Stok</h2>
+        <table id="stockTable">
+            <thead>
+                <tr>
+                    <th>Nama Barang</th>
+                    <th>Stok Tersedia</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        
+        <h2>Peminjaman Aktif</h2>
+        <table id="borrowTable">
+            <thead>
+                <tr>
+                    <th>Nama Barang</th>
+                    <th>Jumlah</th>
+                    <th>Peminjam</th>
+                    <th>Tanggal Pinjam</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
